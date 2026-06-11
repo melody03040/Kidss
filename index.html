@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>兒童任務打卡表</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌈 我的任務小天地 🌈</h1>
+
+    <div class="decoration">
+        🦄 ☁️ ⭐️ 🌸 🐰 🌈
+    </div>
+
+    <div class="task-list">
+
+        <div class="task">
+            <label>
+                <input type="checkbox" class="taskCheck">
+                🪥 自己刷牙
+            </label>
+        </div>
+
+        <div class="task">
+            <label>
+                <input type="checkbox" class="taskCheck">
+                🛏️ 整理床鋪
+            </label>
+        </div>
+
+        <div class="task">
+            <label>
+                <input type="checkbox" class="taskCheck">
+                📚 閱讀15分鐘
+            </label>
+        </div>
+
+        <div class="task">
+            <label>
+                <input type="checkbox" class="taskCheck">
+                🥦 吃蔬菜
+            </label>
+        </div>
+
+        <div class="task">
+            <label>
+                <input type="checkbox" class="taskCheck">
+                🧸 收拾玩具
+            </label>
+        </div>
+
+    </div>
+
+    <div class="reward-box">
+        <h2>⭐️ 我的星星 ⭐️</h2>
+        <div id="starCount">0</div>
+    </div>
+
+    <button id="resetBtn">
+        🔄 重新開始
+    </button>
+
+</div>
+
+<div class="progress-box">
+    <h3>今日完成度</h3>
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+    <span id="percent">0%</span>
+</div>
+
+<div id="popup" class="popup">
+    🌟 太棒了！完成一項任務！
+</div>
+
+<div id="celebrate" class="celebrate">
+    🎉 恭喜全部完成！🎉
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
